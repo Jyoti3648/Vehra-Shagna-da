@@ -812,3 +812,87 @@ body:not(.is-ready) .sticky-bag-bar {
     font-size: 0.78rem !important;
   }
 }
+/* === Single-Row Mobile Nav + Visible Brand Header (2026-12-23) === */
+@media (max-width: 768px) {
+  .site-header,
+  .site-header .header-inner,
+  .site-header .header-inner-luxury,
+  .header-inner,
+  .header-inner-luxury {
+    overflow: visible !important;
+    height: auto !important;
+    min-height: 0 !important;
+  }
+  .site-header .header-inner,
+  .site-header .header-inner-luxury,
+  .header-inner,
+  .header-inner-luxury {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 8px !important;
+    padding: 10px 10px 8px !important;
+  }
+  .site-header .brand-logo,
+  .header-inner .brand-logo,
+  .header-inner-luxury .brand-logo {
+    order: 1 !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 8px !important;
+    max-width: 100% !important;
+    flex: 0 0 auto !important;
+  }
+  .site-header .brand-mark-img,
+  .header-inner .brand-mark-img,
+  .header-inner-luxury .brand-mark-img {
+    width: 34px !important;
+    height: 34px !important;
+    flex: 0 0 auto !important;
+  }
+  .site-header .brand-wordmark,
+  .header-inner .brand-wordmark,
+  .header-inner-luxury .brand-wordmark {
+    font-size: 1.35rem !important;
+    line-height: 1.05 !important;
+    white-space: nowrap !important;
+  }
+  .site-header .header-nav-group,
+  .site-header .header-actions,
+  .site-header .site-nav,
+  .header-inner .site-nav,
+  .header-inner-luxury .site-nav {
+    order: 2 !important;
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 10px !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+    -webkit-overflow-scrolling: touch !important;
+    scrollbar-width: none !important;
+    padding: 2px 2px 4px !important;
+  }
+  .site-header .site-nav::-webkit-scrollbar,
+  .header-inner .site-nav::-webkit-scrollbar {
+    display: none !important;
+  }
+  .site-header .site-nav a,
+  .site-header .header-cta,
+  .site-header .btn-sm,
+  .header-inner .site-nav a,
+  .header-inner .header-cta {
+    flex: 0 0 auto !important;
+    white-space: nowrap !important;
+    font-size: 0.68rem !important;
+    letter-spacing: 0.04em !important;
+    padding: 4px 6px !important;
+    line-height: 1.2 !important;
+  }
+}
