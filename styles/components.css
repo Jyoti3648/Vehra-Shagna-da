@@ -542,3 +542,87 @@ h1, h2, h3, .runway-header h2, #look-label {
     cursor: pointer;
   }
 }
+/* === Hero Feedback Final Pass (2026-12-23) === */
+.site-header .brand-logo,
+.header-inner .brand-logo,
+.header-inner-luxury .brand-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.site-header .brand-mark-img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+.site-header .brand-wordmark {
+  font-family: var(--font-display, "Instrument Serif", Georgia, serif);
+  font-size: 1.35rem;
+  font-style: normal;
+  letter-spacing: 0.03em;
+}
+.hero-copy h1 .serif-italic,
+.hero-copy h1 em,
+.hero-copy .hero-accent {
+  font-style: normal !important;
+  transform: none !important;
+  display: inline;
+}
+.hero-copy .lede {
+  max-width: 40ch;
+  margin-inline: 0;
+  line-height: 1.55;
+  overflow-wrap: normal;
+  word-break: normal;
+}
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+.hero-actions .btn,
+.hero-actions a.btn-primary,
+.hero-actions button.btn-primary,
+.btn-primary {
+  background-color: #8a363e !important;
+  border-color: #8a363e !important;
+  color: #ffffff !important;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 10px 20px;
+  text-decoration: none;
+}
+.hero-actions .btn-outline,
+.hero-actions a.btn-outline {
+  background-color: transparent !important;
+  color: #1e1b18 !important;
+  border-color: #8a363e !important;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 10px 20px;
+  text-decoration: none;
+}
+@media (max-width: 768px) {
+  .site-header .brand-mark-img {
+    width: 36px;
+    height: 36px;
+  }
+  .site-header .brand-wordmark {
+    font-size: 1.15rem;
+  }
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+  }
+  .hero-actions .btn {
+    width: 100%;
+  }
+}
