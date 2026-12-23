@@ -771,3 +771,44 @@ body:not(.is-ready) .sticky-bag-bar {
     pointer-events: none;
   }
 }
+/* === Mobile Header Order Fix: Logo Top, Nav + Atelier + CTA Bottom (2026-12-23) === */
+@media (max-width: 768px) {
+  .site-header .header-inner,
+  .site-header .header-inner-luxury,
+  .header-inner,
+  .header-inner-luxury {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 10px !important;
+    padding: 12px 14px !important;
+  }
+  .site-header .brand-logo,
+  .header-inner .brand-logo,
+  .header-inner-luxury .brand-logo {
+    order: 1 !important;
+    flex: 0 0 auto !important;
+    width: auto !important;
+    justify-content: center !important;
+    gap: 10px !important;
+  }
+  .site-header .header-nav-group,
+  .site-header .header-actions,
+  .site-header .site-nav,
+  .header-inner .site-nav {
+    order: 2 !important;
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 8px 14px !important;
+    width: 100% !important;
+  }
+  .site-header .site-nav a,
+  .site-header .header-cta,
+  .site-header .btn-sm {
+    white-space: nowrap !important;
+    font-size: 0.78rem !important;
+  }
+}
