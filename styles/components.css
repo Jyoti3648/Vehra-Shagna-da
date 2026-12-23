@@ -740,3 +740,34 @@ body:not(.is-ready) .sticky-bag-bar {
     font-size: 0.85rem !important;
   }
 }
+/* === Runway Sticky Bag Clearance (2026-12-23) === */
+@media (max-width: 768px) {
+  .runway-section {
+    padding-bottom: 108px !important;
+    position: relative;
+    z-index: 1;
+  }
+  .runway-controls {
+    position: relative;
+    z-index: 2;
+    margin-bottom: 20px;
+    padding-bottom: 8px;
+    background: transparent;
+  }
+  #look-label {
+    position: relative;
+    z-index: 2;
+  }
+  .look-grid {
+    padding-top: 28px !important;
+  }
+  .sticky-bag-bar {
+    z-index: 950 !important;
+    backdrop-filter: blur(8px);
+  }
+  .sticky-bag-bar.is-hidden {
+    opacity: 0;
+    transform: translateY(16px);
+    pointer-events: none;
+  }
+}

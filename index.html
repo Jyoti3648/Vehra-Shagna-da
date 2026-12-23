@@ -22,9 +22,9 @@
   href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@300;400;500&display=swap"
   rel="stylesheet"
 />
-<link rel="stylesheet" href="styles/tokens.css?v=1798023443" />
-<link rel="stylesheet" href="styles/components.css?v=1798023443" />
-<link rel="stylesheet" href="styles/sections.css?v=1798023443" />
+<link rel="stylesheet" href="styles/tokens.css?v=1798024038" />
+<link rel="stylesheet" href="styles/components.css?v=1798024038" />
+<link rel="stylesheet" href="styles/sections.css?v=1798024038" />
 
 </head>
 <body>
@@ -192,6 +192,27 @@ pill.onkeydown=e=>e.key==='Enter'&&pill.click();
 let x0=null;track.onpointerdown=e=>x0=e.clientX;
 track.onpointerup=e=>{if(x0!==null&&Math.abs(e.clientX-x0)>40)go(e.clientX<x0?1:-1);x0=null};
 addEventListener('resize',draw);draw();
+})();
+</script>
+<script>
+(function () {
+  var bar = document.getElementById("sticky-bag-bar");
+  var runway = document.querySelector(".runway-section");
+  if (!bar || !runway) return;
+  function updateBarVisibility() {
+    if (window.innerWidth > 768) {
+      bar.classList.remove("is-hidden");
+      return;
+    }
+    var r = runway.getBoundingClientRect();
+    var vh = window.innerHeight || document.documentElement.clientHeight;
+    var inOrNearRunway = r.top < vh * 0.92 && r.bottom > 120;
+    bar.classList.toggle("is-hidden", !inOrNearRunway);
+  }
+  window.addEventListener("scroll", updateBarVisibility, { passive: true });
+  window.addEventListener("resize", updateBarVisibility, { passive: true });
+  window.addEventListener("pageshow", updateBarVisibility);
+  document.addEventListener("DOMContentLoaded", updateBarVisibility);
 })();
 </script>
 
