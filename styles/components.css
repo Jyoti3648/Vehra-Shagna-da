@@ -698,3 +698,45 @@ body:not(.is-ready) .sticky-bag-bar {
     font-size: 0.72rem;
   }
 }
+/* === Prominent Mobile Brand Logo (2026-12-23) === */
+@media (max-width: 768px) {
+  .site-header .header-inner,
+  .site-header .header-inner-luxury,
+  .header-inner,
+  .header-inner-luxury {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 10px 18px !important;
+    padding: 12px 14px !important;
+  }
+  .site-header .brand-logo,
+  .header-inner .brand-logo,
+  .header-inner-luxury .brand-logo {
+    flex: 1 1 100% !important;
+    justify-content: center !important;
+    gap: 12px !important;
+  }
+  .site-header .brand-mark-img,
+  .header-inner .brand-mark-img,
+  .header-inner-luxury .brand-mark-img {
+    width: 60px !important;
+    height: 60px !important;
+  }
+  .site-header .brand-wordmark,
+  .header-inner .brand-wordmark,
+  .header-inner-luxury .brand-wordmark {
+    font-size: 1.9rem !important;
+    line-height: 1 !important;
+    letter-spacing: 0.03em !important;
+  }
+  .site-header .site-nav,
+  .header-inner .site-nav {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 18px !important;
+    font-size: 0.85rem !important;
+  }
+}
