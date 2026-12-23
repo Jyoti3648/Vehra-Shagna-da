@@ -626,3 +626,23 @@ h1, h2, h3, .runway-header h2, #look-label {
     width: 100%;
   }
 }
+/* === Smooth Preloader Fade & bfcache Guard (2026-12-23) === */
+#vehra-loader {
+  transition: opacity 0.25s ease, visibility 0.25s ease;
+}
+#vehra-loader.is-done,
+body.is-ready #vehra-loader {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+body:not(.is-ready) .sticky-bag-bar {
+  opacity: 0;
+  pointer-events: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  #vehra-loader,
+  .sticky-bag-bar {
+    transition: none !important;
+  }
+}

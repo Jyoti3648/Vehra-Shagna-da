@@ -296,3 +296,40 @@
     });
   }
 })();
+/* === Smooth Loader & bfcache Recovery (2026-12-23) === */
+(function () {
+  function hideVehraLoader() {
+    var loader = document.getElementById("vehra-loader");
+    document.body && document.body.classList.add("is-ready");
+    document.body && document.body.classList.remove("is-loading");
+    if (!loader) return;
+    loader.classList.add("is-done");
+    loader.style.opacity = "0";
+    loader.style.pointerEvents = "none";
+    window.setTimeout(function () {
+      if (loader && parseFloat(getComputedStyle(loader).opacity) === 0) {
+        loader.style.display = "none";
+      }
+    }, 260);
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", function () {
+      window.setTimeout(hideVehraLoader, 120);
+    }, { once: true });
+  } else {
+    window.setTimeout(hideVehraLoader, 60);
+  }
+
+  window.addEventListener("load", hideVehraLoader, { once: true });
+  window.addEventListener("pageshow", function () {
+    hideVehraLoader();
+    var bagEl = document.getElementById("bag-count");
+    var stickyCount = document.getElementById("sticky-bag-count");
+    var lookLabel = document.getElementById("look-label");
+    var stickyLook = document.getElementById("sticky-look-name");
+    if (bagEl && stickyCount) stickyCount.textContent = bagEl.textContent;
+    if (lookLabel && stickyLook) stickyLook.textContent = lookLabel.textContent;
+  });
+  window.setTimeout(hideVehraLoader, 1200);
+})();
