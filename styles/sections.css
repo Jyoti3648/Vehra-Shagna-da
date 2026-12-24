@@ -357,3 +357,83 @@
     pointer-events: none;
   }
 }
+/* === Exact Single-Line Mobile Nav Row (2026-12-24) === */
+@media (max-width: 768px) {
+  .site-header,
+  .site-header .container,
+  .site-header .header-inner,
+  .site-header .header-inner-luxury,
+  .header-inner,
+  .header-inner-luxury {
+    max-width: 100% !important;
+    overflow-x: clip !important;
+  }
+  .site-header .header-inner,
+  .site-header .header-inner-luxury,
+  .header-inner,
+  .header-inner-luxury {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 8px !important;
+    padding: 10px 8px !important;
+  }
+  .site-header .brand-logo,
+  .header-inner .brand-logo,
+  .header-inner-luxury .brand-logo {
+    order: 1 !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 8px !important;
+    white-space: nowrap !important;
+  }
+  .site-header .brand-mark-img {
+    width: 30px !important;
+    height: 30px !important;
+  }
+  .site-header .brand-wordmark {
+    font-size: 1.35rem !important;
+    line-height: 1 !important;
+  }
+  .site-header .header-nav-row,
+  .site-header .site-nav,
+  .header-inner .site-nav,
+  .header-inner-luxury .site-nav {
+    order: 2 !important;
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 6px !important;
+    width: 100% !important;
+    overflow-x: auto !important;
+    -webkit-overflow-scrolling: touch !important;
+    scrollbar-width: none !important;
+    padding: 2px 0 !important;
+  }
+  .site-header .site-nav::-webkit-scrollbar {
+    display: none !important;
+  }
+  .site-header .site-nav > *,
+  .site-header .site-nav a,
+  .site-header .header-cta,
+  .site-header .btn-sm,
+  .header-inner .site-nav a {
+    flex: 0 0 auto !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    white-space: nowrap !important;
+    font-size: 9.5px !important;
+    letter-spacing: 0.04em !important;
+    line-height: 1.1 !important;
+    padding: 4px 6px !important;
+    margin: 0 !important;
+  }
+  .site-header .header-cta,
+  .site-header .btn-sm {
+    border-width: 1px !important;
+  }
+}

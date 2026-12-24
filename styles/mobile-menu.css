@@ -1,0 +1,94 @@
+
+/* Vehra Shagna Da — Single Line Mobile Navigation */
+
+.site-header .mobile-menu {
+    display: none !important;
+}
+
+@media (max-width: 820px) {
+
+    .site-header .header-inner.header-luxury {
+        display: grid !important;
+        grid-template-columns: max-content max-content !important;
+        justify-content: center !important;
+        align-items: center !important;
+        column-gap: 10px !important;
+        row-gap: 4px !important;
+        width: calc(100% - 16px) !important;
+        padding: 12px 0 5px !important;
+    }
+
+    /* Logo centred above menu */
+
+    .site-header .header-inner > .brand-logo {
+        grid-column: 1 / -1 !important;
+        grid-row: 1 !important;
+        justify-self: center !important;
+        justify-content: center !important;
+        width: auto !important;
+        gap: 8px !important;
+    }
+
+    .site-header .brand-mark-img {
+        width: 30px !important;
+        height: 30px !important;
+    }
+
+    .site-header .brand-wordmark {
+        font-size: 24px !important;
+        line-height: 1.1 !important;
+    }
+
+    /* Both navigation groups on the same row */
+
+    .site-header .header-inner > .site-nav {
+        display: flex !important;
+        grid-row: 2 !important;
+        flex-direction: row !important;
+        flex-wrap: nowrap !important;
+        justify-content: center !important;
+        align-items: center !important;
+        gap: 10px !important;
+        width: auto !important;
+        padding: 0 !important;
+        overflow: visible !important;
+        max-width: none !important;
+    }
+
+    .site-header .site-nav.nav-left {
+        grid-column: 1 !important;
+    }
+
+    .site-header .site-nav.nav-right {
+        grid-column: 2 !important;
+    }
+
+    /* Compact mobile menu typography */
+
+    .site-header .header-inner > .site-nav a {
+        display: inline-flex !important;
+        align-items: center !important;
+        font-size: clamp(9px, 2.55vw, 11px) !important;
+        font-weight: 500 !important;
+        letter-spacing: 0.01em !important;
+        line-height: 1.2 !important;
+        white-space: nowrap !important;
+        padding: 0 !important;
+        min-height: 36px !important;
+    }
+
+    .site-header .site-nav .nav-cta-link {
+        color: var(--burgundy-royal) !important;
+        border-bottom: none !important;
+    }
+}
+
+@media (max-width: 350px) {
+    .site-header .header-inner.header-luxury {
+        column-gap: 6px !important;
+    }
+
+    .site-header .header-inner > .site-nav {
+        gap: 6px !important;
+    }
+}
