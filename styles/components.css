@@ -976,3 +976,58 @@ body:not(.is-ready) .sticky-bag-bar {
     border-width: 1px !important;
   }
 }
+/* === Force Single-Line Mobile Nav Regardless of Wrapper (2026-12-24) === */
+@media (max-width: 768px) {
+  .site-header .header-inner,
+  .site-header .header-inner-luxury,
+  .header-inner,
+  .header-inner-luxury {
+    display: grid !important;
+    grid-template-columns: 1fr !important;
+    grid-template-areas:
+      "brand"
+      "links" !important;
+    row-gap: 8px !important;
+    padding: 10px 8px !important;
+    justify-items: center !important;
+  }
+  .site-header .brand-logo,
+  .header-inner .brand-logo {
+    grid-area: brand !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+    white-space: nowrap !important;
+  }
+  .site-header .header-inner > :not(.brand-logo),
+  .site-header .header-inner-luxury > :not(.brand-logo) {
+    grid-area: links !important;
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 8px !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    overflow-x: auto !important;
+    -webkit-overflow-scrolling: touch !important;
+    scrollbar-width: none !important;
+  }
+  .site-header .header-inner > :not(.brand-logo)::-webkit-scrollbar,
+  .site-header .header-inner-luxury > :not(.brand-logo)::-webkit-scrollbar {
+    display: none !important;
+  }
+  .site-header .header-inner > :not(.brand-logo) a,
+  .site-header .header-inner > :not(.brand-logo) button,
+  .site-header .header-inner-luxury > :not(.brand-logo) a,
+  .site-header .header-inner-luxury > :not(.brand-logo) button {
+    flex: 0 0 auto !important;
+    white-space: nowrap !important;
+    font-size: 9px !important;
+    letter-spacing: 0.03em !important;
+    padding: 4px 5px !important;
+    line-height: 1.1 !important;
+    margin: 0 !important;
+  }
+}
